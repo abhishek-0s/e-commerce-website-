@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+	<rect width="100%" height="100%" rx="28" fill="#f7f9fb" />
+	<rect x="60" y="40" width="300" height="340" rx="24" fill="#0b1220" />
+	<rect x="80" y="60" width="260" height="300" rx="16" fill="url(#iphoneGrad)" />
+	<defs>
+		<linearGradient id="iphoneGrad" x1="0" x2="1">
+			<stop offset="0%" stop-color="#1b1f3a" />
+			<stop offset="100%" stop-color="#3b8bff" />
+		</linearGradient>
+	</defs>
+	<text x="210" y="220" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial" font-size="28">iPhone 14</text>
+	<rect x="185" y="370" width="50" height="6" rx="3" fill="#222" />
+</svg>

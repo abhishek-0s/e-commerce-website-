@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🛒 Vibrant E-Commerce Store</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="{{ url_for('home_page') }}">Home</a></li>
+      <li><a href="{{ url_for('product_page') }}">Products</a></li>
+      <li><a href="{{ url_for('card_page') }}">Cart</a></li>
+      <li><a href="{{ url_for('login_page') }}">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="promo-strip">🔥 Free shipping on orders over <strong>₹999</strong> • Use code <em>VIBRANT10</em>
+        </div>
+        <h1 class="pulse">Welcome to Vibrant E-Commerce</h1>
+        <p>Discover top deals on electronics, books, groceries and more — handpicked just for you.</p>
+
+        <div class="search-bar">
+          <input type="search" placeholder="Search products, brands or categories...">
+          <button class="cta-btn" onclick="location.href='{{ url_for('product_page') }}'">Search</button>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="{{ url_for('product_page') }}" class="cta-btn">Shop Now</a>
+          <a href="{{ url_for('product_page') }}#" class="cta-outline">Explore Categories</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="{{ url_for('static', filename='images/laptop.svg') }}" alt="Hero product" />
+      </div>
+    </section>
+
+    <!-- Featured / Product Listing -->
+    <h2>🛍️ Available Products</h2>
+
+    <!-- Featured categories -->
+    <section class="featured-cats">
+      <div class="featured-grid">
+        <div class="featured-card">
+          <img src="{{ url_for('static', filename='images/iphone14.svg') }}" alt="Mobiles">
+          <h4>Mobiles</h4>
+        </div>
+        <div class="featured-card">
+          <img src="{{ url_for('static', filename='images/book_mechanical.svg') }}" alt="Books">
+          <h4>Engineering Books</h4>
+        </div>
+        <div class="featured-card">
+          <img src="{{ url_for('static', filename='images/grocery_logo.svg') }}" alt="Grocery">
+          <h4>Grocery</h4>
+        </div>
+        <div class="featured-card">
+          <img src="{{ url_for('static', filename='images/garmin_fenix.svg') }}" alt="Watches">
+          <h4>Watches</h4>
+        </div>
+      </div>
+    </section>
+    <div class="products-grid">
+      <div class="product-card">
+        <h3>💻 Laptop</h3>
+        <p>Price: ₹15,000</p>
+        <button onclick="addToCart('Laptop', 15000)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <h3>🖱️ Mouse</h3>
+        <p>Price: ₹250</p>
+        <button onclick="addToCart('Mouse', 250)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <h3>🎧 Headphones</h3>
+        <p>Price: ₹200</p>
+        <button onclick="addToCart('Headphones', 200)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Phones Section (added to homepage) -->
+    <section class="mobile-section">
+      <h2>📱 Available Phones</h2>
+      <div class="mobiles-grid">
+        <div class="mobile-item">
+          <img src="{{ url_for('static', filename='images/iphone14.svg') }}" alt="iPhone 14">
+          <h3>iPhone 14</h3>
+          <div class="mobile-price">₹79,900</div>
+          <div class="mobile-actions">
+            <button onclick="addToCart('iPhone 14', 79900)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <img src="{{ url_for('static', filename='images/samsung_s23.svg') }}" alt="Samsung S23">
+          <h3>Samsung S23</h3>
+          <div class="mobile-price">₹65,000</div>
+          <div class="mobile-actions">
+            <button onclick="addToCart('Samsung S23', 65000)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <img src="{{ url_for('static', filename='images/pixel8.svg') }}" alt="Pixel 8">
+          <h3>Google Pixel 8</h3>
+          <div class="mobile-price">₹58,000</div>
+          <div class="mobile-actions">
+            <button onclick="addToCart('Google Pixel 8', 58000)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <img src="{{ url_for('static', filename='images/oneplus_11.svg') }}" alt="OnePlus 11">
+          <h3>OnePlus 11</h3>
+          <div class="mobile-price">₹49,999</div>
+          <div class="mobile-actions">
+            <button onclick="addToCart('OnePlus 11', 49999)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <img src="{{ url_for('static', filename='images/xiaomi_13.svg') }}" alt="Xiaomi 13">
+          <h3>Xiaomi 13</h3>
+          <div class="mobile-price">₹39,999</div>
+          <div class="mobile-actions">
+            <button onclick="addToCart('Xiaomi 13', 39999)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Books Section (added to homepage) -->
+    <section class="book-section">
+      <h2>📚 Available Books</h2>
+      <div class="books-grid">
+        <div class="book-item">
+          <img src="{{ url_for('static', filename='images/book_mechanical.svg') }}" alt="Mechanics of Machines">
+          <h3>Mechanics of Machines</h3>
+          <div class="book-author">by J. Smith</div>
+          <div class="book-price">₹450</div>
+          <div class="book-actions">
+            <button onclick="addToCart('Mechanics of Machines', 450)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-item">
+          <img src="{{ url_for('static', filename='images/book_electrical.svg') }}"
+            alt="Fundamentals of Electrical Eng.">
+          <h3>Fundamentals of Electrical Eng.</h3>
+          <div class="book-author">by A. Kumar</div>
+          <div class="book-price">₹520</div>
+          <div class="book-actions">
+            <button onclick="addToCart('Fundamentals of Electrical Eng.', 520)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-item">
+          <img src="{{ url_for('static', filename='images/book_compsci.svg') }}" alt="Data Structures & Algorithms">
+          <h3>Data Structures & Algorithms</h3>
+          <div class="book-author">by R. Gupta</div>
+          <div class="book-price">₹480</div>
+          <div class="book-actions">
+            <button onclick="addToCart('Data Structures & Algorithms', 480)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-item">
+          <img src="{{ url_for('static', filename='images/book_chemical.svg') }}" alt="Chemical Process Eng.">
+          <h3>Chemical Process Eng.</h3>
+          <div class="book-author">by M. Patel</div>
+          <div class="book-price">₹530</div>
+          <div class="book-actions">
+            <button onclick="addToCart('Chemical Process Eng.', 530)" class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </div>
+
+  <script>
+    function addToCart(productName, price) {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      const existingItem = cart.find(item => item.name === productName);
+
+      if (existingItem) {
+        existingItem.quantity += 1;
+      } else {
+        cart.push({ name: productName, price: price, quantity: 1 });
+      }
+
+      localStorage.setItem('cart', JSON.stringify(cart));
+      alert(`${productName} added to cart for ₹${price.toLocaleString()}!`);
+    }
+  </script>
+</body>
+
+</html>

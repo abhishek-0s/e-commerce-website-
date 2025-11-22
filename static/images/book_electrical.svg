@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220">
+  <rect width="100%" height="100%" rx="12" fill="#f7fbff" stroke="#d7e8f8"/>
+  <rect x="24" y="20" width="120" height="180" rx="8" fill="#ffffff" stroke="#e6f0ff"/>
+  <g transform="translate(160,40)">
+    <rect width="100" height="30" rx="6" fill="#fff4e6"/>
+    <text x="50" y="20" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" fill="#0b4f6c">Fundamentals</text>
+    <text x="50" y="44" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#0b4f6c">of Electrical Eng.</text>
+  </g>
+</svg>

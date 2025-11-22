@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+	<rect width="100%" height="100%" rx="28" fill="#fff9f7" />
+	<rect x="60" y="44" width="300" height="332" rx="20" fill="#0a0a0a" />
+	<rect x="84" y="70" width="252" height="276" rx="12" fill="url(#oneplusGrad)" />
+	<defs>
+		<linearGradient id="oneplusGrad" x1="0" x2="1">
+			<stop offset="0%" stop-color="#ff4d4d" />
+			<stop offset="100%" stop-color="#ffb86b" />
+		</linearGradient>
+	</defs>
+	<text x="210" y="220" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial" font-size="26">OnePlus 11</text>
+</svg>

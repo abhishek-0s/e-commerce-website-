@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="100%" height="100%" rx="18" fill="#fffaf6" />
+  <rect x="64" y="48" width="112" height="128" rx="14" fill="#0b2b14" />
+  <circle cx="120" cy="110" r="32" fill="#ffbc42" />
+  <text x="120" y="116" text-anchor="middle" fill="#07180a" font-family="Segoe UI, Arial" font-size="14">Fitbit</text>
+  <text x="120" y="136" text-anchor="middle" fill="#07180a" font-family="Segoe UI, Arial" font-size="10">Versa</text>
+</svg>

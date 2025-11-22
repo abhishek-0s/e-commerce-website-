@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <rect width="100%" height="100%" rx="12" fill="#f0fbff" stroke="#7fd3ff" stroke-width="2" />
+  <g fill="#0b6b9a" font-family="Segoe UI, Arial" font-weight="700" font-size="20" text-anchor="middle">
+    <text x="50%" y="48%">Dairy</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔐 Login - Vibrant E-Commerce</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="{{ url_for('home_page') }}">Home</a></li>
+      <li><a href="{{ url_for('product_page') }}">Products</a></li>
+      <li><a href="{{ url_for('card_page') }}">Cart</a></li>
+      <li><a href="{{ url_for('login_page') }}">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="login-container">
+      <form class="login-form" onsubmit="handleLogin(event)">
+        <h2>🚀 Welcome Back!</h2>
+
+        <div class="form-group">
+          <label for="email">📧 Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">🔒 Password:</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p style="text-align: center; margin-top: 20px; color: #666;">
+          Don't have an account? <a href="#" style="color: #ff6b6b; text-decoration: none;">Sign up here!</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function handleLogin(event) {
+      event.preventDefault();
+      const email = document.getElementById('email').value;
+      alert(`Welcome back, ${email}! 🎉`);
+      window.location.href = '{{ url_for('home_page') }}';
+    }
+  </script>
+</body>
+
+</html>

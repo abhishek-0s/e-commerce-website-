@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="100%" height="100%" rx="18" fill="#fffafc" />
+  <rect x="56" y="40" width="128" height="152" rx="20" fill="#0b0b1a" />
+  <circle cx="120" cy="116" r="34" fill="#ff6b6b" />
+  <text x="120" y="120" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial" font-size="14">Garmin</text>
+  <text x="120" y="140" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial" font-size="10">Fenix</text>
+</svg>

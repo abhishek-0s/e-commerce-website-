@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+	<rect width="100%" height="100%" rx="28" fill="#fbfbff" />
+	<rect x="64" y="44" width="292" height="332" rx="20" fill="#0b1020" />
+	<rect x="86" y="72" width="248" height="288" rx="12" fill="url(#pixelGrad)" />
+	<defs>
+		<linearGradient id="pixelGrad" x1="0" x2="1">
+			<stop offset="0%" stop-color="#ffca5c" />
+			<stop offset="100%" stop-color="#ff7a7a" />
+		</linearGradient>
+	</defs>
+	<text x="210" y="220" text-anchor="middle" fill="#08121a" font-family="Segoe UI, Arial" font-size="26">Pixel 8</text>
+</svg>

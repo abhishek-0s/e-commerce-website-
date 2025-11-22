@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160">
+  <rect width="100%" height="100%" rx="12" fill="#fff8f7" stroke="#ffd6cc"/>
+  <g transform="translate(18,18)">
+    <ellipse cx="80" cy="70" rx="58" ry="28" fill="#ffe9d1" stroke="#f7b48b"/>
+    <text x="80" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" fill="#c65a2f">Pasta</text>
+  </g>
+</svg>
